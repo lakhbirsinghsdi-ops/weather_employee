@@ -27,6 +27,6 @@ A simple Django web application that demonstrates the Model–View–Template (M
 
 ### 1️⃣ Clone Repository
 ```bash
-git clone https://github.com/lakhbirsinghsdi-ops/employee_weather.git
+git clone https://github.com/lakhbirsinghsdi-ops/weather_employee.git
 cd exotica
 
